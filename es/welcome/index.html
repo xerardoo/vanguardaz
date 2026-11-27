@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="es" data-alt-lang="en" data-alt-url="../../welcome/">
+<head>
+  <meta charset="utf-8">
+  <script>
+    /* Language preference, shared by every page of the site. English is the default. A visitor who picked
+       Spanish is sent to the Spanish version of whatever English page they open next (ad parameters are kept).
+       Search engines have no saved choice, so they always get the URL they asked for. */
+    (function () {
+      var KEY = "vz_lang", d = document.documentElement;
+      document.addEventListener("click", function (e) {
+        var a = e.target.closest && e.target.closest(".lang-switch a");
+        if (!a) return;
+        try { localStorage.setItem(KEY, a.getAttribute("data-lang")); } catch (err) {}
+        (window.dataLayer = window.dataLayer || []).push({ event: "language_switch", language: a.getAttribute("data-lang") });
+      });
+      try {
+        if (d.lang === "en" && localStorage.getItem(KEY) === "es" && !/bot|crawl|spider|slurp|mediapartners/i.test(navigator.userAgent)) {
+          location.replace(new URL(d.getAttribute("data-alt-url"), location.href).href.split(/[?#]/)[0] + location.search + location.hash);
+        }
+      } catch (err) {}
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bienvenido | Vanguard Windows and Doors, Área de Phoenix AZ</title>
+  <meta name="description" content="Vanguard Windows and Doors suministra e instala ventanas y puertas en toda el área metropolitana de Phoenix. ¿Dueño de casa o contratista? Elige tu camino y pide tu cotización.">
+  <meta name="theme-color" content="#0B1638">
+  <link rel="canonical" href="https://vanguardaz.com/es/welcome/">
+  <link rel="alternate" hreflang="en" href="https://vanguardaz.com/welcome/">
+  <link rel="alternate" hreflang="es" href="https://vanguardaz.com/es/welcome/">
+  <link rel="alternate" hreflang="x-default" href="https://vanguardaz.com/welcome/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vanguard Windows and Doors">
+  <meta property="og:url" content="https://vanguardaz.com/es/welcome/">
+  <meta property="og:locale" content="es_US">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../welcome/img/logo-mark.png">
+  <meta property="og:title" content="Bienvenido | Vanguard Windows and Doors">
+  <meta property="og:description" content="Hecho para durar. Al precio justo. Listo rápido. ¿Dueño de casa o contratista? Empieza aquí.">
+  <meta property="og:image" content="https://vanguardaz.com/welcome/img/gallery/IMG_20260811_085445_036-m.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #13235B;          /* logo frame */
+      --navy-deep: #0B1638;
+      --steel: #3E5F8E;         /* logo muntins */
+      --steel-light: #8FA8CC;
+      --carbonized: #5C5E62;    /* Ford Carbonized Gray */
+      --carbonized-dark: #2E2F32;
+      --paper: #FFFFFF;
+      --mist: #F3F4F6;
+      --line: #E3E5E9;
+      --ink-soft: rgba(255, 255, 255, .78);
+      --gutter: clamp(16px, 4vw, 40px);
+      --max: 1120px;
+      --serif: "Playfair Display", Georgia, "Times New Roman", serif;
+      --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      font-size: 1.0625rem;
+      line-height: 1.6;
+      color: #fff;
+      background: var(--navy-deep);
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: calc(var(--max) + 2 * var(--gutter));
+      margin: 0 auto;
+      padding-inline: var(--gutter);
+    }
+
+    /* ---------- Header ---------- */
+    .site-header { position: relative; z-index: 2; }
+    .nav { display: flex; align-items: center; gap: 20px; min-height: 80px; padding-top: env(safe-area-inset-top, 0px); }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; margin-right: auto; }
+    .brand img { width: 40px; height: 40px; border-radius: 8px; background: #fff; padding: 2px; }
+    .brand-name { font-family: var(--serif); font-weight: 700; font-size: 1.375rem; letter-spacing: .02em; line-height: 1; }
+    .brand-sub { display: block; font-size: .6875rem; font-weight: 500; letter-spacing: .14em; color: var(--steel-light); margin-top: 4px; }
+    .nav-phone { font-weight: 600; text-decoration: none; white-space: nowrap; }
+    .nav-phone:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+    /* ---------- Choose ---------- */
+    .choose { padding-block: clamp(24px, 5vw, 56px) clamp(56px, 9vw, 112px); }
+    .choose h1 {
+      font-family: var(--sans);
+      font-weight: 800;
+      font-size: clamp(2.5rem, 7vw, 5.25rem);
+      line-height: .98;
+      letter-spacing: -.035em;
+      text-transform: uppercase;
+      margin: 0;
+      max-width: 14ch;
+    }
+    .choose .lead { margin: 20px 0 0; max-width: 46ch; font-size: clamp(1.0625rem, 1.6vw, 1.25rem); color: var(--ink-soft); }
+    .paths { display: grid; gap: 14px; margin-top: clamp(32px, 5vw, 52px); }
+
+    .path {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      min-height: clamp(340px, 52vw, 480px);
+      padding: clamp(24px, 3.4vw, 40px);
+      border-radius: 22px;
+      overflow: hidden;
+      text-decoration: none;
+      color: #fff;
+      isolation: isolate;
+    }
+    .path img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; transition: transform .8s cubic-bezier(.2, .7, .2, 1); }
+    .path::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(180deg, rgba(11, 22, 56, .3) 0%, rgba(11, 22, 56, .72) 40%, rgba(11, 22, 56, .96) 100%);
+    }
+    .path:hover img, .path:focus-visible img { transform: scale(1.05); }
+    .path:focus-visible { outline: 3px solid var(--steel-light); outline-offset: 4px; }
+    .path .who { margin: 0 0 6px; font-size: .9375rem; font-weight: 600; color: #fff; opacity: .85; }
+    .path h2 { margin: 0; font-family: var(--serif); font-weight: 700; font-size: clamp(1.875rem, 3.6vw, 2.75rem); line-height: 1.08; letter-spacing: -.02em; }
+    .path p { margin: 12px 0 0; max-width: 36ch; font-size: 1.0625rem; color: rgba(255, 255, 255, .9); }
+    .path .go {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      align-self: flex-start;
+      margin-top: 22px;
+      min-height: 52px;
+      padding: 14px 26px;
+      border-radius: 999px;
+      background: #fff;
+      color: var(--navy);
+      font-weight: 700;
+      transition: background-color .2s ease, gap .2s ease;
+    }
+    .path .go svg { width: 18px; height: 18px; transition: transform .2s ease; }
+    .path:hover .go, .path:focus-visible .go { background: var(--mist); }
+    .path:hover .go svg, .path:focus-visible .go svg { transform: translateX(4px); }
+    @media (min-width: 800px) { .paths { grid-template-columns: 1fr 1fr; gap: 18px; } }
+
+    .not-sure { margin: 28px 0 0; font-size: 1rem; color: var(--ink-soft); }
+    .not-sure a { color: #fff; font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--steel-light); }
+
+    /* ---------- Quiet info band ---------- */
+    .info { background: var(--paper); color: #1E2024; padding-block: clamp(56px, 8vw, 96px); }
+    .info-grid { display: grid; gap: 48px; }
+    .info h2 { margin: 0 0 20px; font-family: var(--serif); font-weight: 700; font-size: 1.5rem; line-height: 1.2; color: var(--navy); letter-spacing: -.01em; }
+
+    .contact-list { display: grid; gap: 16px; margin: 0; padding: 0; list-style: none; }
+    .contact-list li { display: flex; gap: 14px; align-items: flex-start; }
+    .contact-list .icon { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 11px; background: var(--navy); color: #fff; }
+    .contact-list .icon svg { width: 18px; height: 18px; }
+    .contact-list small { display: block; color: var(--carbonized); font-size: .8125rem; }
+    .contact-list a, .contact-list b { font-weight: 600; font-size: 1rem; color: var(--navy); text-decoration: none; }
+    .contact-list a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+    .reviews-quiet .stars { display: inline-flex; gap: 2px; color: #F5B83D; }
+    .reviews-quiet .stars svg { width: 16px; height: 16px; }
+    .reviews-quiet .stars .off { color: #D3D6DC; }
+    .rv-summary { display: flex; align-items: center; gap: 10px; margin: -8px 0 16px; font-size: .9375rem; color: var(--carbonized); }
+    .rv-summary strong { font-family: var(--serif); font-size: 1.5rem; line-height: 1; color: var(--navy); }
+    .rv-track { display: grid; margin: 0; padding: 0; list-style: none; touch-action: pan-y; }
+    /* all slides share one cell, so the box keeps the height of the tallest review */
+    .rv-slide {
+      grid-area: 1 / 1;
+      padding: 22px 24px;
+      border-radius: 14px;
+      background: var(--mist);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .5s ease, visibility 0s linear .5s;
+    }
+    .rv-slide.is-active { opacity: 1; visibility: visible; transition: opacity .5s ease; }
+    .rv-text {
+      margin: 10px 0 16px;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #1E2024;
+      display: -webkit-box;
+      -webkit-line-clamp: 5;
+      line-clamp: 5;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .rv-author { display: flex; align-items: center; gap: 10px; font-size: .875rem; color: var(--carbonized); }
+    .rv-author img, .rv-initial { flex: none; width: 34px; height: 34px; border-radius: 50%; object-fit: cover; }
+    .rv-initial { display: grid; place-items: center; background: var(--steel); color: #fff; font-weight: 600; }
+    .rv-author b { display: block; color: #1E2024; font-weight: 600; }
+    .rv-controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; }
+    .rv-dots { display: flex; gap: 6px; }
+    .rv-dots button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 999px; background: #C9CDD4; cursor: pointer; transition: width .3s ease, background-color .3s ease; }
+    .rv-dots button[aria-current="true"] { width: 22px; background: var(--navy); }
+    .rv-dots button:focus-visible, .rv-arrows button:focus-visible { outline: 2px solid var(--steel); outline-offset: 3px; }
+    .rv-arrows { display: flex; gap: 6px; }
+    .rv-arrows button { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--line); background: #fff; color: var(--navy); cursor: pointer; transition: background-color .2s ease; }
+    .rv-arrows button:hover { background: var(--mist); }
+    .rv-arrows svg { width: 16px; height: 16px; }
+    .rv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 20px; }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: 1.5px solid var(--navy);
+      background: transparent;
+      color: var(--navy);
+      font-weight: 600;
+      font-size: .9375rem;
+      text-decoration: none;
+      transition: background-color .2s ease, color .2s ease;
+    }
+    .btn-secondary svg { width: 16px; height: 16px; }
+    .btn-secondary:hover { background: var(--navy); color: #fff; }
+    .btn-secondary:focus-visible { outline: 3px solid var(--steel-light); outline-offset: 3px; }
+    .rv-all { font-size: .9375rem; font-weight: 500; color: var(--carbonized); text-decoration: underline; text-underline-offset: 3px; }
+    .rv-all:hover { color: var(--navy); }
+    .rv-empty { margin: 0; color: var(--carbonized); font-size: 1rem; }
+    .rv-empty a { color: var(--navy); font-weight: 600; }
+    @media (min-width: 900px) { .info-grid { grid-template-columns: 1fr 1.2fr; gap: 80px; } }
+
+    .is-pending { background: #FFF3CD; color: #664D03; border-radius: 6px; padding: 0 8px; }
+
+    /* ---------- Language switch ---------- */
+    .lang-switch { display: inline-flex; flex: none; gap: 2px; padding: 3px; border-radius: 999px; background: rgba(255, 255, 255, .1); font-size: .8125rem; font-weight: 700; }
+    .lang-switch a { padding: 6px 12px; border-radius: 999px; color: rgba(255, 255, 255, .85); text-decoration: none; line-height: 1; }
+    .lang-switch a:hover { background: rgba(255, 255, 255, .12); }
+    .lang-switch a[aria-current] { background: #fff; color: var(--navy); }
+    .lang-switch a:focus-visible { outline: 3px solid var(--steel-light); outline-offset: 2px; }
+    @media (max-width: 560px) { .nav { gap: 10px; } .brand-sub { display: none; } .brand-name { font-size: 1.25rem; white-space: nowrap; } .lang-switch a { padding: 5px 9px; } .nav-phone { font-size: .9375rem; } }
+    @media (max-width: 400px) { .brand { gap: 8px; } .brand img { width: 34px; height: 34px; } .nav-phone { font-size: .8125rem; } }
+
+    /* ---------- Footer ---------- */
+    .site-footer { background: var(--carbonized-dark); color: rgba(255, 255, 255, .6); padding-block: 28px calc(28px + env(safe-area-inset-bottom, 0px)); font-size: .875rem; }
+    .footer-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+    .site-footer a { color: #fff; text-decoration: none; }
+    .site-footer a:hover { text-decoration: underline; }
+
+    /* ---------- Motion ---------- */
+    .rise { animation: rise .7s cubic-bezier(.2, .7, .2, 1) both; }
+    .rise.d1 { animation-delay: .08s; } .rise.d2 { animation-delay: .16s; } .rise.d3 { animation-delay: .24s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Principal">
+      <a class="brand" href="./" aria-label="Vanguard Windows and Doors, inicio">
+        <img src="../../welcome/img/logo-mark.png" alt="" width="40" height="40">
+        <span><span class="brand-name">VANGUARD</span><span class="brand-sub">WINDOWS AND DOORS</span></span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Idioma">
+  <a href="../../welcome/" lang="en" hreflang="en" data-lang="en" title="English">EN</a>
+  <a href="./" lang="es" hreflang="es" data-lang="es" aria-current="true" title="Español">ES</a>
+</div>
+      <a class="nav-phone" href="tel:+14804068351">(480) 406-8351</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="choose" aria-labelledby="welcome-title">
+      <div class="container">
+        <h1 id="welcome-title" class="rise">Bienvenido. ¿A quién ayudamos hoy?</h1>
+        <p class="lead rise d1">Elige la opción que va contigo y te llevamos al lugar correcto. Ventanas y puertas de calidad, un precio que se ajusta a tu presupuesto y un tiempo de entrega corto, en toda el área metropolitana de Phoenix.</p>
+
+        <div class="paths">
+          <!-- Homeowners go to the residential landing page -->
+          <a class="path rise d2" href="../websitetwo/" data-audience="homeowner">
+            <img src="../../welcome/img/gallery/IMG_20260811_085445_036-m.jpg" alt="" width="900" height="506">
+            <p class="who">Para tu casa</p>
+            <h2>Soy dueño de casa</h2>
+            <p>Ventanas y puertas de calidad a un precio que se ajusta a tu presupuesto. Pide tu cotización gratis en unos 30 segundos.</p>
+            <span class="go">Quiero mi cotización gratis
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+
+          <!-- Contractors and builders go to the portfolio / builders page -->
+          <a class="path rise d3" href="../portfolio/" data-audience="contractor">
+            <img src="../../welcome/img/gallery/IMG_20260827_114956_009-m.jpg" alt="" width="900" height="506">
+            <p class="who">Para obra nueva</p>
+            <h2>Soy contratista o constructor</h2>
+            <p>Ventanas y puertas suministradas e instaladas según tu calendario. Envíanos tus planos y recibe una cotización abertura por abertura.</p>
+            <span class="go">Mira cómo trabajamos
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+        </div>
+
+        <p class="not-sure rise d3">¿No sabes cuál eres? Llámanos al <a href="tel:+14804068351">(480) 406-8351</a>.</p>
+      </div>
+    </section>
+
+    <!-- Contact and reviews, kept quiet on purpose -->
+    <section class="info" aria-label="Contacto y reseñas">
+      <div class="container info-grid">
+        <div>
+          <h2>Contáctanos</h2>
+          <ul class="contact-list">
+            <li>
+              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+              <span><small>Llama o escribe</small><a href="tel:+14804068351">(480) 406-8351</a></span>
+            </li>
+            <li>
+              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <span><small>Oficina</small><a href="https://www.google.com/maps/search/?api=1&query=1050+N+Fairway+Dr+Suite+B112+Avondale+AZ+85323" target="_blank" rel="noopener">1050 N Fairway Dr, Suite B112<br>Avondale, AZ 85323</a></span>
+            </li>
+            <li>
+              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+              <span><small>Dónde trabajamos</small><b>Área metropolitana de Phoenix y ciudades y condados cercanos</b></span>
+            </li>
+            <li>
+              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+              <span><small>Con licencia y seguro</small><b>ROC <span class="lic-value">[Número de ROC]</span><br>Seguro: <span class="lic-value">[Datos del seguro]</span></b></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="reviews-quiet">
+          <h2>Lo que dice la gente</h2>
+          <div class="rv-summary" id="rv-summary" hidden>
+            <strong id="rv-rating"></strong>
+            <span class="stars" id="rv-rating-stars" aria-hidden="true"></span>
+            <span id="rv-count"></span>
+          </div>
+
+          <!-- Filled from Google by the script at the bottom; stays hidden until reviews load -->
+          <div id="rv-carousel" aria-roledescription="carrusel" aria-label="Reseñas de clientes en Google" hidden>
+            <ul class="rv-track" id="rv-track" aria-live="polite"></ul>
+            <div class="rv-controls">
+              <div class="rv-dots" id="rv-dots"></div>
+              <div class="rv-arrows">
+                <button type="button" id="rv-prev" aria-label="Reseña anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+                <button type="button" id="rv-next" aria-label="Reseña siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Shown until reviews load (or if they never do) -->
+          <p class="rv-empty" id="rv-empty">Lee lo que dicen nuestros clientes en Google.</p>
+          <div class="rv-actions">
+            <a class="btn-secondary" href="https://g.page/r/CUk26hKiIjuuEBM/review" target="_blank" rel="noopener">
+              Deja una reseña
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            </a>
+            <a class="rv-all" id="rv-source" href="https://maps.google.com/?cid=12554666465722775113" target="_blank" rel="noopener">Ver todas las reseñas en Google</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>&copy; <span id="y">2026</span> Vanguard Windows and Doors</span>
+      <span><a href="../websitetwo/">Dueños de casa</a> &nbsp;&middot;&nbsp; <a href="../portfolio/">Constructores y contratistas</a></span>
+    </div>
+  </footer>
+
+  <script>
+    /* ---------- Settings ----------
+       GOOGLE_MAPS_API_KEY: key with "Maps JavaScript API" and "Places API (New)" enabled,
+         restricted to your domain (it is visible in the page source).
+       PLACE_ID: your business's Place ID.
+       Tracking: each choice is pushed to window.dataLayer ("audience_choice") for Google Tag Manager / GA4. */
+    const GOOGLE_MAPS_API_KEY = "AIzaSyCsJivaDDzqHryNLFjIKx2iq1JWpDqhZHU";
+    const PLACE_ID = "ChIJbVXUZk20EUwRSTbqEqIiO64";
+    const MIN_RATING = 4;          // show 4 and 5 star reviews
+    const MIN_REVIEWS_FOR_COUNT = 5;
+
+    /* Backup reviews, used only if Google can't be reached. Paste REAL reviews here, copied word for word
+       from your Google Business Profile. Never write or edit one. Leave the list empty if you have none.
+       Example of one entry:
+       { rating: 5, text: "The review text...", authorAttribution: { displayName: "Jane D." }, relativePublishTimeDescription: "2 weeks ago" } */
+    const FALLBACK_REVIEWS = [];
+    const AUTOPLAY_MS = 8000;
+
+    document.getElementById("y").textContent = new Date().getFullYear();
+    // licence and insurance placeholders stay highlighted until they are replaced with real values
+    document.querySelectorAll(".lic-value").forEach(el => {
+      if (el.textContent.trim().startsWith("[")) {
+        el.classList.add("is-pending");
+        console.warn("Vanguard: still to fill in ->", el.textContent.trim());
+      }
+    });
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.dataLayer = window.dataLayer || [];
+
+    /* ---------- Carry ad tracking (utm, gclid, fbclid) to the page the visitor picks ---------- */
+    const incoming = new URLSearchParams(location.search);
+    const keep = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "gclid", "fbclid"]
+      .filter(k => incoming.get(k));
+    document.querySelectorAll(".path").forEach(a => {
+      if (keep.length) {
+        const url = new URL(a.getAttribute("href"), location.href);
+        keep.forEach(k => url.searchParams.set(k, incoming.get(k)));
+        a.href = url.href;
+      }
+      a.addEventListener("click", () => {
+        window.dataLayer.push({ event: "audience_choice", audience: a.dataset.audience });
+      });
+    });
+
+    /* ---------- Google reviews (Maps JavaScript API, Places library) ---------- */
+    const STAR = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg>';
+
+    function starsHTML(rating) {
+      const full = Math.round(rating);
+      return Array.from({ length: 5 }, (_, i) => i < full ? STAR : STAR.replace("<svg", '<svg class="off"')).join("");
+    }
+
+    function buildSlide(review) {
+      const li = document.createElement("li");
+      li.className = "rv-slide";
+      li.setAttribute("role", "group");
+      li.setAttribute("aria-roledescription", "diapositiva");
+
+      const stars = document.createElement("span");
+      stars.className = "stars";
+      stars.innerHTML = starsHTML(review.rating);
+      stars.setAttribute("aria-label", review.rating + " de 5 estrellas");
+
+      const text = document.createElement("p");
+      text.className = "rv-text";
+      text.textContent = review.text;
+
+      const author = document.createElement("div");
+      author.className = "rv-author";
+      const name = (review.authorAttribution && review.authorAttribution.displayName) || "Usuario de Google";
+      const photo = review.authorAttribution && review.authorAttribution.photoURI;
+      if (photo) {
+        const img = document.createElement("img");
+        img.src = photo;
+        img.alt = "";
+        img.referrerPolicy = "no-referrer";
+        img.loading = "lazy";
+        author.append(img);
+      } else {
+        const initial = document.createElement("span");
+        initial.className = "rv-initial";
+        initial.textContent = name.charAt(0).toUpperCase();
+        author.append(initial);
+      }
+      const meta = document.createElement("span");
+      const b = document.createElement("b");
+      b.textContent = name;
+      meta.append(b, review.relativePublishTimeDescription || "");
+      author.append(meta);
+
+      li.append(stars, text, author);
+      return li;
+    }
+
+    function startCarousel(root, slides) {
+      const dotsBox = document.getElementById("rv-dots");
+      const dots = slides.map((_, i) => {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.setAttribute("aria-label", "Ver reseña " + (i + 1));
+        dot.addEventListener("click", () => { go(i); restart(); });
+        dotsBox.append(dot);
+        return dot;
+      });
+
+      let index = 0;
+      let timer = null;
+
+      function go(i) {
+        index = (i + slides.length) % slides.length;
+        slides.forEach((s, n) => {
+          s.classList.toggle("is-active", n === index);
+          s.setAttribute("aria-label", (n + 1) + " de " + slides.length);
+        });
+        dots.forEach((d, n) => d.setAttribute("aria-current", n === index ? "true" : "false"));
+      }
+      function stop() { clearInterval(timer); timer = null; }
+      function restart() {
+        stop();
+        if (!reduceMotion && slides.length > 1) timer = setInterval(() => go(index + 1), AUTOPLAY_MS);
+      }
+
+      document.getElementById("rv-prev").addEventListener("click", () => { go(index - 1); restart(); });
+      document.getElementById("rv-next").addEventListener("click", () => { go(index + 1); restart(); });
+      root.addEventListener("mouseenter", stop);
+      root.addEventListener("mouseleave", restart);
+      root.addEventListener("focusin", stop);
+      root.addEventListener("focusout", restart);
+
+      // swipe on touch screens
+      let startX = null;
+      const trackEl = document.getElementById("rv-track");
+      trackEl.addEventListener("pointerdown", e => { startX = e.clientX; });
+      trackEl.addEventListener("pointerup", e => {
+        if (startX === null) return;
+        const dx = e.clientX - startX;
+        startX = null;
+        if (Math.abs(dx) > 40) { go(index + (dx < 0 ? 1 : -1)); restart(); }
+      });
+
+      if (slides.length < 2) root.querySelector(".rv-controls").hidden = true;
+      go(0);
+      restart();
+    }
+
+    let reviewsShown = false;
+    function showReviews(reviews) {
+      if (reviewsShown || !reviews.length) return;
+      reviewsShown = true;
+      const root = document.getElementById("rv-carousel");
+      const slides = reviews.map(buildSlide);
+      document.getElementById("rv-track").append(...slides);
+      root.hidden = false;
+      document.getElementById("rv-empty").hidden = true;
+      startCarousel(root, slides);
+    }
+
+    // used when Google can't be reached (blocked key, offline, no reviews): only REAL reviews pasted above
+    function useFallbackReviews() {
+      showReviews(FALLBACK_REVIEWS.filter(r => r.rating >= MIN_RATING && r.text));
+    }
+
+    window.initReviews = async function () {
+      try {
+        const { Place } = await google.maps.importLibrary("places");
+        const place = new Place({ id: PLACE_ID });
+        await place.fetchFields({ fields: ["rating", "userRatingCount", "reviews", "googleMapsURI"] });
+
+        // a "5.0 from 1 review" line reads weaker than no line at all, so wait for a few reviews
+        if (place.rating && place.userRatingCount >= MIN_REVIEWS_FOR_COUNT) {
+          document.getElementById("rv-rating").textContent = place.rating.toFixed(1);
+          document.getElementById("rv-rating-stars").innerHTML = starsHTML(place.rating);
+          document.getElementById("rv-count").textContent = place.userRatingCount + " reseñas en Google";
+          document.getElementById("rv-summary").hidden = false;
+        }
+        if (place.googleMapsURI) document.getElementById("rv-source").href = place.googleMapsURI;
+
+        const reviews = (place.reviews || []).filter(r => r.rating >= MIN_RATING && r.text);
+        if (reviews.length) showReviews(reviews);
+        else useFallbackReviews();
+      } catch (err) {
+        console.warn("Google reviews could not be loaded:", err);
+        useFallbackReviews();
+      }
+    };
+    window.gm_authFailure = useFallbackReviews;   // key rejected for this domain
+
+    if (GOOGLE_MAPS_API_KEY !== "YOUR_API_KEY" && PLACE_ID !== "YOUR_PLACE_ID") {
+      const s = document.createElement("script");
+      s.src = "https://maps.googleapis.com/maps/api/js?key=" + encodeURIComponent(GOOGLE_MAPS_API_KEY) +
+              "&language=" + document.documentElement.lang + "&v=weekly&loading=async&callback=initReviews";
+      s.async = true;
+      s.onerror = useFallbackReviews;
+      document.head.append(s);
+    } else {
+      useFallbackReviews();
+    }
+  </script>
+</body>
+</html>

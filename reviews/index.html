@@ -1,11 +1,44 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-alt-lang="es" data-alt-url="../es/reviews/">
 <head>
   <meta charset="utf-8">
+  <script>
+    /* Language preference, shared by every page of the site. English is the default. A visitor who picked
+       Spanish is sent to the Spanish version of whatever English page they open next (ad parameters are kept).
+       Search engines have no saved choice, so they always get the URL they asked for. */
+    (function () {
+      var KEY = "vz_lang", d = document.documentElement;
+      document.addEventListener("click", function (e) {
+        var a = e.target.closest && e.target.closest(".lang-switch a");
+        if (!a) return;
+        try { localStorage.setItem(KEY, a.getAttribute("data-lang")); } catch (err) {}
+        (window.dataLayer = window.dataLayer || []).push({ event: "language_switch", language: a.getAttribute("data-lang") });
+      });
+      try {
+        if (d.lang === "en" && localStorage.getItem(KEY) === "es" && !/bot|crawl|spider|slurp|mediapartners/i.test(navigator.userAgent)) {
+          location.replace(new URL(d.getAttribute("data-alt-url"), location.href).href.split(/[?#]/)[0] + location.search + location.hash);
+        }
+      } catch (err) {}
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Vanguard Window Solutions</title>
-  <meta name="description" content="Vanguard Window Solutions LLC — premium residential and commercial window and door installation across the Phoenix, Arizona metro area.">
+  <title>Vanguard Windows and Doors</title>
+  <meta name="description" content="Vanguard Windows and Doors — premium residential and commercial window and door installation across the Phoenix, Arizona metro area.">
   <meta name="theme-color" content="#0D1A45">
+  <link rel="canonical" href="https://vanguardaz.com/reviews/">
+  <link rel="alternate" hreflang="en" href="https://vanguardaz.com/reviews/">
+  <link rel="alternate" hreflang="es" href="https://vanguardaz.com/es/reviews/">
+  <link rel="alternate" hreflang="x-default" href="https://vanguardaz.com/reviews/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vanguard Windows and Doors">
+  <meta property="og:url" content="https://vanguardaz.com/reviews/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="noindex, follow">
+  <meta property="og:title" content="Vanguard Windows and Doors">
+  <meta property="og:description" content="Vanguard Windows and Doors — premium residential and commercial window and door installation across the Phoenix, Arizona metro area.">
+  <meta property="og:image" content="https://vanguardaz.com/img/vanguard.jpg">
   <link rel="icon" href="../img/vanguard.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -462,12 +495,24 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation: none !important; transition: none !important; }
     }
+
+    /* ---------- Language switch ---------- */
+    .lang-switch { position: absolute; z-index: 5; top: calc(14px + env(safe-area-inset-top, 0px)); right: 16px; display: inline-flex; gap: 2px; padding: 3px; border-radius: 999px; background: rgba(255, 255, 255, .12); font-size: .8125rem; font-weight: 700; }
+    .lang-switch a { padding: 6px 12px; border-radius: 999px; color: rgba(255, 255, 255, .85); text-decoration: none; line-height: 1; }
+    .lang-switch a:hover { background: rgba(255, 255, 255, .14); }
+    .lang-switch a[aria-current] { background: #fff; color: var(--navy); }
+    .lang-switch a:focus-visible { outline: 3px solid var(--steel-light); outline-offset: 2px; }
+    @media (max-width: 899px) { .wrap { padding-top: 68px; } }
   </style>
 </head>
 <body>
+  <div class="lang-switch" role="group" aria-label="Language">
+    <a href="./" lang="en" hreflang="en" data-lang="en" aria-current="true" title="English">EN</a>
+    <a href="../es/reviews/" lang="es" hreflang="es" data-lang="es" title="Español">ES</a>
+  </div>
   <main class="wrap">
     <section class="card" aria-labelledby="review-title">
-      <img class="logo" src="../img/vanguard.jpg" alt="Vanguard Window Solutions LLC" width="190" height="224">
+      <img class="logo" src="../img/vanguard.jpg" alt="Vanguard Windows and Doors" width="190" height="224">
 
       <h2 id="review-title">How did we do?</h2>
       <p>Your review helps other Arizona homeowners and businesses find a team they can trust. It takes less than a minute.</p>
@@ -494,7 +539,7 @@
     <section class="info">
       <span class="eyebrow">Phoenix Metro &middot; Arizona</span>
       <h1>Premium windows &amp; doors, <em>installed right.</em></h1>
-      <p class="lead">Vanguard Window Solutions delivers precision installation for homes and commercial properties across the Valley.</p>
+      <p class="lead">Vanguard Windows and Doors delivers precision installation for homes and commercial properties across the Phoenix metro area.</p>
 
       <ul class="tags">
         <li>Residential</li>
@@ -532,13 +577,13 @@
         </li>
         <li>
           <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
-          <span>Serving Phoenix and all surrounding cities</span>
+          <span>Serving the Phoenix metro area and surrounding cities and counties</span>
         </li>
       </ul>
     </section>
   </main>
 
-  <footer>&copy; <span id="y">2026</span> Vanguard Window Solutions LLC</footer>
+  <footer>&copy; <span id="y">2026</span> Vanguard Windows and Doors</footer>
   <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
 
   <script>
@@ -681,7 +726,7 @@
     if (GOOGLE_MAPS_API_KEY !== "YOUR_API_KEY" && PLACE_ID !== "YOUR_PLACE_ID") {
       const s = document.createElement("script");
       s.src = "https://maps.googleapis.com/maps/api/js?key=" + encodeURIComponent(GOOGLE_MAPS_API_KEY) +
-              "&v=weekly&loading=async&callback=initReviews";
+              "&language=" + document.documentElement.lang + "&v=weekly&loading=async&callback=initReviews";
       s.async = true;
       document.head.append(s);
     }
