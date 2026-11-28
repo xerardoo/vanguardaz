@@ -83,7 +83,7 @@ function buildPage(page) {
         return part
           .replace('"inLanguage": "en"', '"inLanguage": "es"')
           .replace(`"url": "${urlEn}"`, `"url": "${urlEs}"`)
-          .replace(/("description": ")([^"]*)(")/, (m, a, v, c) => { const es = tr(v, where + ' @ld'); return es === null ? m : a + es + c; });
+          .replace(/("(?:name|description)": ")([^"]*)(")/g, (m, a, v, c) => { const es = tr(v, where + ' @ld'); return es === null ? m : a + es + c; });
       }
       let s = part;
       for (const [en, es] of JS) if (s.includes(en)) { usedJs.add(en); s = s.split(en).join(es); }
@@ -113,7 +113,19 @@ ${ind}</div>`;
   // 4. paths: the Spanish page lives one level deeper but shares the English images
   if (page.dir === '') html = html.replace(/(?<![\w./-])img\//g, '../img/');
   else if (page.dir === 'reviews/') html = html.replace(/\.\.\/img\//g, '../../img/');
-  else html = html.replace(/(?<![\w./-])img\//g, `../../${page.dir}img/`);
+  else {
+    html = html.replace(/(?<![\w./-])img\//g, `../../${page.dir}img/`);
+    html = html.replace(/\.\.\/videos\//g, '../../videos/');
+  }
+
+  // video: use the Spanish cut if it exists, otherwise keep the English one and say so
+  if (fs.existsSync(ROOT + 'videos/Vanguard_ES_45s_social.mp4')) {
+    html = html.split('Vanguard_EN_45s_social.mp4').join('Vanguard_ES_45s_social.mp4')
+      .replace('"inLanguage": "en-US"', '"inLanguage": "es-US"')
+      .replace('<!-- video-note -->', '');
+  } else {
+    html = html.replace('<!-- video-note -->', '<p class="video-note">Video en inglés.</p>');
+  }
 
   // 5. map embed in Spanish
   html = html.replace('&output=embed', '&output=embed&hl=es');

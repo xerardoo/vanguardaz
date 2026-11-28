@@ -44,6 +44,19 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="../../portfolio/img/gallery/IMG_20260827_114956_009-m.jpg"
         imagesrcset="../../portfolio/img/gallery/IMG_20260827_114956_009-m.jpg 900w, ../../portfolio/img/gallery/IMG_20260827_114956_009-l.jpg 1800w" imagesizes="100vw">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "Vanguard Windows and Doors en 45 segundos",
+    "description": "Un video de 45 segundos sobre Vanguard Windows and Doors, instaladores de ventanas y puertas en el área metropolitana de Phoenix.",
+    "thumbnailUrl": "https://vanguardaz.com/videos/Vanguard_poster.jpg",
+    "contentUrl": "https://vanguardaz.com/videos/Vanguard_EN_45s_social.mp4",
+    "uploadDate": "2026-11-26",
+    "duration": "PT45S",
+    "inLanguage": "en-US"
+  }
+  </script>
   <style>
     :root {
       --navy: #13235B;          /* logo frame */
@@ -625,6 +638,21 @@
     @media (max-width: 560px) { .nav { gap: 10px; } .brand img { width: 34px; height: 34px; } .brand-name { font-size: 1.125rem; } .lang-switch a { padding: 5px 9px; } .nav-phone b { font-size: .9375rem; } }
     @media (max-width: 380px) { .brand { gap: 8px; } .brand-name { font-size: .9375rem; } .lang-switch a { padding: 5px 7px; } .nav-phone b { font-size: .8125rem; } }
 
+    /* ---------- Video ---------- */
+    .video-sec { background: var(--navy-deep); color: #fff; }
+    .video-sec h2 { color: #fff; }
+    .video-sec.is-light { background: var(--mist); color: var(--ink); }
+    .video-sec.is-light h2 { color: var(--navy); }
+    .video-grid { display: grid; gap: 40px; align-items: center; }
+    .video-copy p { margin: 18px 0 0; max-width: 46ch; font-size: 1.125rem; color: var(--ink-soft); }
+    .video-sec.is-light .video-copy p { color: var(--carbonized); }
+    .video-copy .btn { margin-top: 28px; }
+    .video-note { margin: 14px 0 0; font-size: .875rem; color: var(--ink-soft); }
+    .video-sec.is-light .video-note { color: var(--carbonized); }
+    .video-frame { width: min(100%, 340px); margin-inline: auto; aspect-ratio: 9 / 16; border-radius: 22px; overflow: hidden; background: #000; box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .6); }
+    .video-frame video { display: block; width: 100%; height: 100%; object-fit: cover; }
+    @media (min-width: 900px) { .video-grid { grid-template-columns: minmax(0, 1fr) auto; gap: 72px; } .video-frame { margin-inline: 0; width: 340px; } }
+
     /* ---------- Mobile ---------- */
     .call-bar { display: none; }
     @media (max-width: 999px) { .nav-links { display: none; } }
@@ -685,7 +713,7 @@
   <a href="../../portfolio/" lang="en" hreflang="en" data-lang="en" title="English">EN</a>
   <a href="./" lang="es" hreflang="es" data-lang="es" aria-current="true" title="Español">ES</a>
 </div>
-      <a class="nav-phone" href="tel:+14804068351">(480) 406-8351</a>
+      <a class="nav-phone" href="tel:+14804068351">(480) 000-0000</a>
       <a class="btn btn-primary" href="#quote">Envía tus planos</a>
     </nav>
   </header>
@@ -707,7 +735,7 @@
             Envíanos tus planos
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <a class="btn btn-ghost" href="tel:+14804068351">Llama al (480) 406-8351</a>
+          <a class="btn btn-ghost" href="tel:+14804068351">Llama al (480) 000-0000</a>
         </div>
       </div>
     </section>
@@ -925,6 +953,27 @@
       </div>
     </section>
 
+    <!-- Video -->
+    <section class="section video-sec is-light" id="video" aria-labelledby="video-title">
+      <div class="container video-grid">
+        <div class="video-copy reveal">
+          <h2 id="video-title">Mira nuestro trabajo en 45 segundos.</h2>
+          <p>Un vistazo rápido a Vanguard y a los trabajos que hacemos, antes de que nos envíes tus planos.</p>
+          <a class="btn btn-primary" href="#quote">
+            Envíanos tus planos
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <p class="video-note">Video en inglés.</p>
+        </div>
+        <div class="video-frame reveal">
+          <video controls playsinline preload="none" poster="../../videos/Vanguard_poster.jpg" title="Vanguard Windows and Doors en 45 segundos">
+            <source src="../../videos/Vanguard_EN_45s_social.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video>
+        </div>
+      </div>
+    </section>
+
     <!-- Process -->
     <section class="section process" id="process" aria-labelledby="process-title">
       <div class="container">
@@ -1085,7 +1134,7 @@
           <ul class="contact-list">
             <li>
               <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
-              <span><small>Llama o escribe</small><a href="tel:+14804068351">(480) 406-8351</a></span>
+              <span><small>Llama o escribe</small><a href="tel:+14804068351">(480) 000-0000</a></span>
             </li>
             <li>
               <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
@@ -1154,7 +1203,7 @@
               Quiero mi cotización para constructores
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </button>
-            <p class="form-note">¿Prefieres platicarlo? Llama al <a href="tel:+14804068351">(480) 406-8351</a>.</p>
+            <p class="form-note">¿Prefieres platicarlo? Llama al <a href="tel:+14804068351">(480) 000-0000</a>.</p>
             <div class="form-status" id="f-status" role="status" hidden></div>
           </form>
         </div>
@@ -1236,7 +1285,7 @@
       <div class="footer-grid">
         <div>Vanguard Windows and Doors<br>Instalación de ventanas y puertas para constructores y dueños de casa</div>
         <div>1050 N Fairway Dr, Suite B112<br>Avondale, AZ 85323</div>
-        <div><a href="tel:+14804068351">(480) 406-8351</a><br><a href="https://g.page/r/CUk26hKiIjuuEBM/review" target="_blank" rel="noopener">Déjanos una reseña en Google</a></div>
+        <div><a href="tel:+14804068351">(480) 000-0000</a><br><a href="https://g.page/r/CUk26hKiIjuuEBM/review" target="_blank" rel="noopener">Déjanos una reseña en Google</a></div>
       </div>
       <p class="footer-copy">&copy; <span id="y">2026</span> Vanguard Windows and Doors. Servimos al área metropolitana de Phoenix y ciudades y condados cercanos.</p>
     </div>
@@ -1286,6 +1335,11 @@
       }
     });
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    /* ---------- Video: count plays (once per visit) ---------- */
+    document.querySelectorAll(".video-frame video").forEach(v => {
+      v.addEventListener("play", () => (window.dataLayer = window.dataLayer || []).push({ event: "video_play", video: "vanguard_45s" }), { once: true });
+    });
 
     /* ---------- Header shadow on scroll ---------- */
     const header = document.querySelector(".site-header");
@@ -1410,7 +1464,7 @@
           "\nIdioma: " + lead.language +
           (lead.message ? "\n" + lead.message : "");
         window.location.href = "sms:" + OFFICE_PHONE + "?&body=" + encodeURIComponent(body);
-        showStatus("ok", "Se abrirá tu app de mensajes con la solicitud lista para enviar. Si no se abre, llámanos al (480) 406-8351.");
+        showStatus("ok", "Se abrirá tu app de mensajes con la solicitud lista para enviar. Si no se abre, llámanos al (480) 000-0000.");
         return;
       }
 
@@ -1426,7 +1480,7 @@
         form.reset();
         showStatus("ok", "Listo, " + lead.name.split(" ")[0] + ". Te llamaremos para revisar los planos.");
       } catch (err) {
-        showStatus("err", "Algo salió mal al enviar tu solicitud. Por favor llámanos al (480) 406-8351.");
+        showStatus("err", "Algo salió mal al enviar tu solicitud. Por favor llámanos al (480) 000-0000.");
       } finally {
         submit.disabled = false;
       }

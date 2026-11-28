@@ -39,7 +39,7 @@ export const TEXT = {
   'Call or text': 'Llama o escribe',
   'Office': 'Oficina',
   'Call': 'Llamar',
-  'Call (480) 406-8351': 'Llama al (480) 406-8351',
+  'Call (480) 000-0000': 'Llama al (480) 000-0000',
   'Free quote': 'Cotización gratis',
   'Get my free quote': 'Quiero mi cotización gratis',
   'Quality windows and doors for your home': 'Ventanas y puertas de calidad para tu casa',
@@ -216,7 +216,7 @@ export const TEXT = {
   'Where do you work?': '¿Dónde trabajan?',
   'We serve the Phoenix metro area and surrounding cities and counties. Not sure we cover you? Give us a call.': 'Servimos al área metropolitana de Phoenix y ciudades y condados cercanos. ¿No sabes si llegamos a ti? Llámanos.',
   "Not sure you need new windows yet? Call anyway. We'll take a look and tell you honestly. If yours still have years left, you'll hear that from us too.": '¿No estás seguro de que necesitas ventanas nuevas? Llama de todos modos. Les echamos un vistazo y te decimos la verdad. Si las tuyas todavía tienen años de vida, también te lo diremos.',
-  'Quality windows and doors at the best price, ready in 3 to 4 weeks. Thermal break options and financing through our partners. Serving the Phoenix metro area. Free quote: (480) 406-8351.': 'Ventanas y puertas de calidad al mejor precio, listas en 3 a 4 semanas. Opciones con ruptura de puente térmico (thermal break) y financiamiento con nuestros aliados. Servimos al área metropolitana de Phoenix. Cotización gratis: (480) 406-8351.',
+  'Quality windows and doors at the best price, ready in 3 to 4 weeks. Thermal break options and financing through our partners. Serving the Phoenix metro area. Free quote: (480) 000-0000.': 'Ventanas y puertas de calidad al mejor precio, listas en 3 a 4 semanas. Opciones con ruptura de puente térmico (thermal break) y financiamiento con nuestros aliados. Servimos al área metropolitana de Phoenix. Cotización gratis: (480) 000-0000.',
   'Built to last. Priced to fit. Ready fast. | Vanguard Windows and Doors': 'Hecho para durar. Al precio justo. Listo rápido. | Vanguard Windows and Doors',
   'Quality windows and doors, a price that fits your budget and a short lead time. Phoenix metro area.': 'Ventanas y puertas de calidad, un precio que se ajusta a tu presupuesto y un tiempo de entrega corto. Área metropolitana de Phoenix.',
   'Window and door replacement and new-construction installation in the Phoenix metro area, Arizona.': 'Reemplazo de ventanas y puertas e instalación en obra nueva en el área metropolitana de Phoenix, Arizona.',
@@ -461,6 +461,15 @@ export const TEXT = {
   "Double glazing and a thermal break can help reduce outside noise, a plus near streets and freeways.": "El vidrio doble y la ruptura térmica pueden ayudar a reducir el ruido de afuera, algo valioso cerca de calles y autopistas.",
   "A thermal break is an insulating barrier inside an aluminum frame. Paired with double-pane glass, it slows the heat traveling through the window, which helps your home stay more comfortable and can help lower your cooling bills.": "Una ruptura de puente térmico es una barrera aislante dentro de un marco de aluminio. Junto con un vidrio doble, frena el calor que viaja por la ventana, lo que ayuda a que tu casa esté más cómoda y puede ayudar a bajar tu factura de enfriamiento.",
   "A thermal break is an insulating barrier inside an aluminum frame. Paired with double-pane glass, it slows the heat traveling through the window, which helps homes stay more comfortable and can help lower cooling bills.": "Una ruptura de puente térmico es una barrera aislante dentro de un marco de aluminio. Junto con un vidrio doble, frena el calor que viaja por la ventana, lo que ayuda a que las casas estén más cómodas y puede ayudar a bajar las facturas de enfriamiento.",
+
+  // ---- video ----
+  "See Vanguard in 45 seconds.": "Conoce Vanguard en 45 segundos.",
+  "A quick look at who we are and the work we do.": "Un vistazo rápido a quiénes somos y al trabajo que hacemos.",
+  "See our work in 45 seconds.": "Mira nuestro trabajo en 45 segundos.",
+  "A quick look at Vanguard and the jobs we take on, before you send us your plans.": "Un vistazo rápido a Vanguard y a los trabajos que hacemos, antes de que nos envíes tus planos.",
+  "Vanguard Windows and Doors in 45 seconds": "Vanguard Windows and Doors en 45 segundos",
+  "Your browser can't play this video.": "Tu navegador no puede reproducir este video.",
+  "A 45 second video about Vanguard Windows and Doors, window and door installers in the Phoenix metro area.": "Un video de 45 segundos sobre Vanguard Windows and Doors, instaladores de ventanas y puertas en el área metropolitana de Phoenix.",
 };
 
 // Form answers (the value="..." of radio buttons). Spanish pages send Spanish answers, plus language: "es".
@@ -501,8 +510,8 @@ export const JS = [
   ['". We got your request and we\'ll call you soon."', '". Recibimos tu solicitud y te llamaremos pronto."'],
   ['"Got it, "', '"Listo, "'],
   ['". We\'ll call you to go over the plans."', '". Te llamaremos para revisar los planos."'],
-  ['"Something went wrong sending your request. Please call us at (480) 406-8351."', '"Algo salió mal al enviar tu solicitud. Por favor llámanos al (480) 406-8351."'],
-  ['"Your messaging app should open with the request ready to send. If it does not, call us at (480) 406-8351."', '"Se abrirá tu app de mensajes con la solicitud lista para enviar. Si no se abre, llámanos al (480) 406-8351."'],
+  ['"Something went wrong sending your request. Please call us at (480) 000-0000."', '"Algo salió mal al enviar tu solicitud. Por favor llámanos al (480) 000-0000."'],
+  ['"Your messaging app should open with the request ready to send. If it does not, call us at (480) 000-0000."', '"Se abrirá tu app de mensajes con la solicitud lista para enviar. Si no se abre, llámanos al (480) 000-0000."'],
   ['"Quote request from "', '"Solicitud de cotización de "'],
   ['"\\nHome in "', '"\\nCasa en "'],
   ['"\\nReplace: "', '"\\nReemplazar: "'],
