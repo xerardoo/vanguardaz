@@ -4,9 +4,9 @@
 
 // Text that is the same in both languages (brand names, address, entities).
 export const SAME = new Set([
-  'Vanguard Windows and Doors', 'VANGUARD', 'WINDOWS AND DOORS', 'Vanguard', 'Google', 'ProVia', 'Alpine Windows',
+  'Vanguard Window Solutions LLC', 'VANGUARD', 'WINDOW SOLUTIONS', 'Vanguard', 'Google', 'ProVia', 'Alpine Windows',
   'International Window', 'roc.az.gov', 'ROC', 'Thermal break', 'Dropbox, Drive, etc.',
-  '1050 N Fairway Dr, Suite B112', 'Avondale, AZ 85323', '1050 N Fairway Dr, Suite B112, Avondale, AZ 85323',
+  '1050 N Fairway Dr,Unit B112', 'Avondale, AZ 85323', '1050 N Fairway Dr,Unit B112, Avondale, AZ 85323',
   'EN', 'ES', 'English', 'Español',
 ]);
 
@@ -19,7 +19,7 @@ export const TEXT = {
   'Phoenix Metro &middot; Arizona': 'Área metropolitana de Phoenix &middot; Arizona',
   'Premium windows &amp; doors,': 'Ventanas y puertas premium,',
   'installed right.': 'bien instaladas.',
-  'Vanguard Windows and Doors delivers precision installation for homes and commercial properties across the Phoenix metro area.': 'Vanguard Windows and Doors ofrece instalación de precisión para casas y propiedades comerciales en toda el área metropolitana de Phoenix.',
+  'Vanguard Window Solutions LLC delivers precision installation for homes and commercial properties across the Phoenix metro area.': 'Vanguard Window Solutions LLC ofrece instalación de precisión para casas y propiedades comerciales en toda el área metropolitana de Phoenix.',
   'Residential': 'Residencial',
   'Commercial': 'Comercial',
   'Windows': 'Ventanas',
@@ -30,12 +30,12 @@ export const TEXT = {
   'Customer reviews from Google': 'Reseñas de clientes en Google',
   'Previous review': 'Reseña anterior',
   'Next review': 'Reseña siguiente',
-  'Vanguard Windows and Doors — premium residential and commercial window and door installation across the Phoenix, Arizona metro area.': 'Vanguard Windows and Doors — instalación de ventanas y puertas premium, residencial y comercial, en el área metropolitana de Phoenix, Arizona.',
+  'Vanguard Window Solutions LLC — premium residential and commercial window and door installation across the Phoenix, Arizona metro area.': 'Vanguard Window Solutions LLC — instalación de ventanas y puertas premium, residencial y comercial, en el área metropolitana de Phoenix, Arizona.',
 
   // ---- shared: header, footer, contact ----
   'Language': 'Idioma',
   'Main': 'Principal',
-  'Vanguard Windows and Doors, home': 'Vanguard Windows and Doors, inicio',
+  'Vanguard Window Solutions LLC, home': 'Vanguard Window Solutions LLC, inicio',
   'Call or text': 'Llama o escribe',
   'Office': 'Oficina',
   'Call': 'Llamar',
@@ -45,7 +45,7 @@ export const TEXT = {
   'Quality windows and doors for your home': 'Ventanas y puertas de calidad para tu casa',
   'For builders &amp; contractors': 'Para constructores y contratistas',
   'Review us on Google': 'Déjanos una reseña en Google',
-  'Vanguard Windows and Doors. Serving the Phoenix metro area and surrounding cities and counties.': 'Vanguard Windows and Doors. Servimos al área metropolitana de Phoenix y ciudades y condados cercanos.',
+  'Vanguard Window Solutions LLC. Serving the Phoenix metro area and surrounding cities and counties.': 'Vanguard Window Solutions LLC. Servimos al área metropolitana de Phoenix y ciudades y condados cercanos.',
   'Project photo': 'Foto del proyecto',
   'Close': 'Cerrar',
   'Previous photo': 'Foto anterior',
@@ -54,7 +54,7 @@ export const TEXT = {
   'P.S.': 'P.D.',
 
   // ---- welcome ----
-  'Welcome | Vanguard Windows and Doors, Phoenix Metro AZ': 'Bienvenido | Vanguard Windows and Doors, Área de Phoenix AZ',
+  'Welcome | Vanguard Window Solutions LLC, Phoenix Metro AZ': 'Bienvenido | Vanguard Window Solutions LLC, Área de Phoenix AZ',
   'Welcome. Who are we helping today?': 'Bienvenido. ¿A quién ayudamos hoy?',
   "Pick the one that sounds like you and we'll take you to the right place. Quality windows and doors, a price that fits your budget and a short lead time, across the Phoenix metro area.": 'Elige la opción que va contigo y te llevamos al lugar correcto. Ventanas y puertas de calidad, un precio que se ajusta a tu presupuesto y un tiempo de entrega corto, en toda el área metropolitana de Phoenix.',
   'For homes': 'Para tu casa',
@@ -79,12 +79,12 @@ export const TEXT = {
   'Homeowners': 'Dueños de casa',
   'Builders &amp; contractors': 'Constructores y contratistas',
   'Contact and reviews': 'Contacto y reseñas',
-  'Vanguard Windows and Doors supplies and installs windows and doors across the Phoenix metro area. Homeowner or contractor? Pick your path and get a quote.': 'Vanguard Windows and Doors suministra e instala ventanas y puertas en toda el área metropolitana de Phoenix. ¿Dueño de casa o contratista? Elige tu camino y pide tu cotización.',
-  'Welcome | Vanguard Windows and Doors': 'Bienvenido | Vanguard Windows and Doors',
+  'Vanguard Window Solutions LLC supplies and installs windows and doors across the Phoenix metro area. Homeowner or contractor? Pick your path and get a quote.': 'Vanguard Window Solutions LLC suministra e instala ventanas y puertas en toda el área metropolitana de Phoenix. ¿Dueño de casa o contratista? Elige tu camino y pide tu cotización.',
+  'Welcome | Vanguard Window Solutions LLC': 'Bienvenido | Vanguard Window Solutions LLC',
   'Built to last. Priced to fit. Ready fast. Homeowner or contractor? Start here.': 'Hecho para durar. Al precio justo. Listo rápido. ¿Dueño de casa o contratista? Empieza aquí.',
 
   // ---- residential pages (websiteone, websitetwo) ----
-  'Window &amp; Door Replacement in the Phoenix Metro Area | Vanguard Windows and Doors': 'Reemplazo de Ventanas y Puertas en el Área de Phoenix | Vanguard Windows and Doors',
+  'Window &amp; Door Replacement in the Phoenix Metro Area | Vanguard Window Solutions LLC': 'Reemplazo de Ventanas y Puertas en el Área de Phoenix | Vanguard Window Solutions LLC',
   'Our work': 'Nuestro trabajo',
   'How it works': 'Cómo funciona',
   'Questions': 'Preguntas',
@@ -192,7 +192,7 @@ export const TEXT = {
   'Anything else?': '¿Algo más?',
   'Rather talk? Call': '¿Prefieres hablar? Llama al',
   'For example: the back slider is hard to open, or the bedroom gets too hot.': 'Por ejemplo: la puerta corrediza de atrás cuesta abrir, o la recámara se calienta demasiado.',
-  'Map to Vanguard Windows and Doors, 1050 N Fairway Dr, Avondale, AZ': 'Mapa a Vanguard Windows and Doors, 1050 N Fairway Dr, Avondale, AZ',
+  'Map to Vanguard Window Solutions LLC, 1050 N Fairway Dr, Avondale, AZ': 'Mapa a Vanguard Window Solutions LLC, 1050 N Fairway Dr, Avondale, AZ',
   'Questions homeowners ask us.': 'Preguntas que nos hacen los dueños de casa.',
   'How long does it take?': '¿Cuánto tarda?',
   "Your windows are made to fit your home, which takes 3 to 4 weeks after you order. We schedule your install day as soon as they're ready.": 'Tus ventanas se hacen a la medida de tu casa, lo que toma de 3 a 4 semanas después de tu pedido. Programamos tu día de instalación apenas estén listas.',
@@ -217,7 +217,7 @@ export const TEXT = {
   'We serve the Phoenix metro area and surrounding cities and counties. Not sure we cover you? Give us a call.': 'Servimos al área metropolitana de Phoenix y ciudades y condados cercanos. ¿No sabes si llegamos a ti? Llámanos.',
   "Not sure you need new windows yet? Call anyway. We'll take a look and tell you honestly. If yours still have years left, you'll hear that from us too.": '¿No estás seguro de que necesitas ventanas nuevas? Llama de todos modos. Les echamos un vistazo y te decimos la verdad. Si las tuyas todavía tienen años de vida, también te lo diremos.',
   'Quality windows and doors at the best price, ready in 3 to 4 weeks. Thermal break options and financing through our partners. Serving the Phoenix metro area. Free quote: (623) 297-2326.': 'Ventanas y puertas de calidad al mejor precio, listas en 3 a 4 semanas. Opciones con ruptura de puente térmico (thermal break) y financiamiento con nuestros aliados. Servimos al área metropolitana de Phoenix. Cotización gratis: (623) 297-2326.',
-  'Built to last. Priced to fit. Ready fast. | Vanguard Windows and Doors': 'Hecho para durar. Al precio justo. Listo rápido. | Vanguard Windows and Doors',
+  'Built to last. Priced to fit. Ready fast. | Vanguard Window Solutions LLC': 'Hecho para durar. Al precio justo. Listo rápido. | Vanguard Window Solutions LLC',
   'Quality windows and doors, a price that fits your budget and a short lead time. Phoenix metro area.': 'Ventanas y puertas de calidad, un precio que se ajusta a tu presupuesto y un tiempo de entrega corto. Área metropolitana de Phoenix.',
   'Window and door replacement and new-construction installation in the Phoenix metro area, Arizona.': 'Reemplazo de ventanas y puertas e instalación en obra nueva en el área metropolitana de Phoenix, Arizona.',
 
@@ -241,7 +241,6 @@ export const TEXT = {
   'Next': 'Siguiente',
   'Where should we send your quote?': '¿A dónde enviamos tu cotización?',
   'Free, no obligation': 'Gratis, sin compromiso',
-  'No pressure': 'Sin presión',
   'We never share your number': 'Nunca compartimos tu número',
   'Quotes for builders &rarr;': 'Cotizaciones para constructores &rarr;',
   "Got it. We'll call you soon.": 'Listo. Te llamaremos pronto.',
@@ -284,7 +283,7 @@ export const TEXT = {
   "Four quick questions, or one phone call. Either way, you'll talk to a real person from our team.": 'Cuatro preguntas rápidas, o una llamada. De cualquier forma, hablarás con una persona real de nuestro equipo.',
 
   // ---- portfolio (builders) ----
-  'Window &amp; Door Supply and Installation for Builders | Vanguard Windows and Doors, Phoenix AZ': 'Suministro e Instalación de Ventanas y Puertas para Constructores | Vanguard Windows and Doors, Phoenix AZ',
+  'Window &amp; Door Supply and Installation for Builders | Vanguard Window Solutions LLC, Phoenix AZ': 'Suministro e Instalación de Ventanas y Puertas para Constructores | Vanguard Window Solutions LLC, Phoenix AZ',
   'What you get': 'Lo que obtienes',
   'Work': 'Proyectos',
   'Process': 'Proceso',
@@ -467,9 +466,15 @@ export const TEXT = {
   "A quick look at who we are and the work we do.": "Un vistazo rápido a quiénes somos y al trabajo que hacemos.",
   "See our work in 45 seconds.": "Mira nuestro trabajo en 45 segundos.",
   "A quick look at Vanguard and the jobs we take on, before you send us your plans.": "Un vistazo rápido a Vanguard y a los trabajos que hacemos, antes de que nos envíes tus planos.",
-  "Vanguard Windows and Doors in 45 seconds": "Vanguard Windows and Doors en 45 segundos",
+  "Vanguard Window Solutions LLC in 45 seconds": "Vanguard Window Solutions LLC en 45 segundos",
   "Your browser can't play this video.": "Tu navegador no puede reproducir este video.",
-  "A 45 second video about Vanguard Windows and Doors, window and door installers in the Phoenix metro area.": "Un video de 45 segundos sobre Vanguard Windows and Doors, instaladores de ventanas y puertas en el área metropolitana de Phoenix.",
+  "A 45 second video about Vanguard Window Solutions LLC, window and door installers in the Phoenix metro area.": "Un video de 45 segundos sobre Vanguard Window Solutions LLC, instaladores de ventanas y puertas en el área metropolitana de Phoenix.",
+
+  // ---- family-owned message ----
+  "Family-owned business. 10+ years of experience. Zero pressure.": "Negocio familiar. Más de 10 años de experiencia. Cero presión.",
+  "Family-owned, 10+ years of experience, zero pressure": "Negocio familiar, más de 10 años de experiencia, cero presión",
+  "10+ years of experience": "Más de 10 años de experiencia",
+  "Family-owned, zero pressure": "Negocio familiar, cero presión",
 };
 
 // Form answers (the value="..." of radio buttons). Spanish pages send Spanish answers, plus language: "es".

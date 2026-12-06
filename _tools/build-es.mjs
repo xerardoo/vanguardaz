@@ -16,10 +16,9 @@ const BASE = 'https://vanguardaz.com/';
 const PAGES = [
   { dir: '',            indexable: true,  h1: null },
   { dir: 'reviews/',    indexable: false, h1: null },
-  { dir: 'welcome/',    indexable: true,  h1: null },
   { dir: 'websiteone/', indexable: true,  h1: 'clamp(1.9rem, 6.2vw, 5rem)' },
-  { dir: 'websitetwo/', indexable: true,  h1: 'clamp(1.9rem, 3.8vw, 2.75rem)' },
-  { dir: 'portfolio/',  indexable: true,  h1: 'clamp(1.9rem, 6.2vw, 5rem)' },
+  { dir: 'homeowner/',  indexable: true,  h1: 'clamp(1.9rem, 3.8vw, 2.75rem)' },
+  { dir: 'contractor/', indexable: true,  h1: 'clamp(1.9rem, 6.2vw, 5rem)' },
 ];
 
 const norm = s => s.replace(/\s+/g, ' ').trim();
